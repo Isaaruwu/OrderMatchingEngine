@@ -93,35 +93,6 @@ Why Pro Rata is slower: Binance exposes L2 (aggregated) depth only. To emulate q
 
 ---
 
-## 🚀 Getting Started
-
-Prerequisites
-- Windows
-- Visual Studio 2022 (C++ toolset)
-- Node.js 18+
-
-Configuration
-- Engine
-  - Market data base URLs (Binance REST/WS)
-  - WebSocket server port/path
-  - Default symbol(s)
-- Dashboard
-  - Engine WebSocket URL
-  - Optional REST base for UI
-
-Build and Run (Engine)
-- Open the solution in Visual Studio (x64 Debug/Release) and Build
-- Set required environment variables
-- Run the executable to start the WebSocket/API server
-
-Run (Dashboard)
-- cd dashboard
-- Copy .env.dev to .env and set the Engine WS URL
-- npm install
-- npm start
-
----
-
 ## 🧭 Roadmap
 
 - Historical replay/backtesting mode
